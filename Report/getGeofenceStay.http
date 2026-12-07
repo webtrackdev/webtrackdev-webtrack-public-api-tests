@@ -1,0 +1,23 @@
+### WD-5879 — Report/getGeofenceStay
+# Entradas y salidas de las unidades en una geocerca, con minutos adentro.
+
+### 1) Centro de distribución
+POST {{baseUrl}}/Report/getGeofenceStay
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "startDate": "2026-12-01T00:00:00",
+  "endDate": "2026-12-01T23:59:59",
+  "geofenceId": 8812
+}
+
+### 2) 400: sin geofenceId
+POST {{baseUrl}}/Report/getGeofenceStay
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "startDate": "2026-12-01T00:00:00",
+  "endDate": "2026-12-01T23:59:59"
+}

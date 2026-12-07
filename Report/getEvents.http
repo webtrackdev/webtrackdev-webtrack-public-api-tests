@@ -1,0 +1,23 @@
+### WD-5879 — Report/getEvents
+# Cantidad de un evento por unidad (8 = Entra a geocerca, 9 = Sale de geocerca).
+
+### 1) Entradas a geocerca
+POST {{baseUrl}}/Report/getEvents
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "startDate": "2026-12-01T00:00:00",
+  "endDate": "2026-12-01T23:59:59",
+  "eventId": 8
+}
+
+### 2) 400: sin eventId
+POST {{baseUrl}}/Report/getEvents
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "startDate": "2026-12-01T00:00:00",
+  "endDate": "2026-12-01T23:59:59"
+}
