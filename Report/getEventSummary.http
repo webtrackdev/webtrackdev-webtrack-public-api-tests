@@ -1,0 +1,13 @@
+### WD-5879 — Report/getEventSummary
+# Resumen por unidad y día con la cantidad de cada evento pedido.
+
+### 1) Entradas y salidas de geocerca
+POST {{baseUrl}}/Report/getEventSummary
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "startDate": "2026-12-01T00:00:00",
+  "endDate": "2026-12-03T23:59:59",
+  "eventIds": [8, 9]
+}

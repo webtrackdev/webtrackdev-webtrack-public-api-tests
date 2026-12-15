@@ -1,0 +1,23 @@
+### WD-5879 — Report/getRunningTime
+# Tiempos por estado por unidad y día (segundos).
+
+### 1) Un día
+POST {{baseUrl}}/Report/getRunningTime
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "startDate": "2026-12-01T00:00:00",
+  "endDate": "2026-12-01T23:59:59"
+}
+
+### 2) Con velocidad de ralentí
+POST {{baseUrl}}/Report/getRunningTime
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "startDate": "2026-12-01T00:00:00",
+  "endDate": "2026-12-01T23:59:59",
+  "idleSpeed": 5
+}

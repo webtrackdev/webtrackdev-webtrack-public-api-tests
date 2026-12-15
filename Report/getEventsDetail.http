@@ -1,0 +1,13 @@
+### WD-5879 — Report/getEventsDetail
+# Cada ocurrencia de un evento con hora y referencia (hora de llegada a clientes). Solo filtra por organización.
+
+### 1) Entradas a geocerca
+POST {{baseUrl}}/Report/getEventsDetail
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "startDate": "2026-12-01T00:00:00",
+  "endDate": "2026-12-01T23:59:59",
+  "eventId": 8
+}
